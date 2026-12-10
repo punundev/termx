@@ -368,21 +368,21 @@ const THEMES = {
     sidebarBg: "#00222b",
     headerBg: "#002b36",
   },
-  "solarized-light": {
-    bg: "#fdf6e3",
-    fg: "#657b83",
-    prompt: "#859900",
-    accent: "#2aa198",
-    sidebarBg: "#eee8d5",
-    headerBg: "#eee8d5",
+  "everforest-dark": {
+    bg: "#2d353b",
+    fg: "#d3c6aa",
+    prompt: "#a7c080",
+    accent: "#7fbbb3",
+    sidebarBg: "#262d32",
+    headerBg: "#2d353b",
   },
-  "clean-light": {
-    bg: "#fafafa",
-    fg: "#27272a",
-    prompt: "#16a34a",
-    accent: "#2563eb",
-    sidebarBg: "#f0f0f0",
-    headerBg: "#f4f4f5",
+  kanagawa: {
+    bg: "#1f1f28",
+    fg: "#dcd7ba",
+    prompt: "#76946a",
+    accent: "#7e9cd8",
+    sidebarBg: "#191920",
+    headerBg: "#1f1f28",
   },
   "tokyo-night": {
     bg: "#1a1b26",
@@ -557,10 +557,10 @@ window.handleMockSubmit = function (event) {
   <span class="text-teal-400">Runtime:</span> Go 1.24+ (CGo / GTK4 / VTE)
   <span class="text-teal-400">Toolkit:</span> GTK4 (4.12+) &amp; Libadwaita (1.4+)
   <span class="text-teal-400">Terminal Core:</span> VTE (vte4 0.74+) with 24-bit TrueColor
-  <span class="text-teal-400">Shell:</span> /usr/bin/fish (Bash fallback)
+  <span class="text-teal-400">Shell:</span> fish / bash / zsh (auto-detected via $PATH)
   <span class="text-teal-400">UI Font:</span> Poppins (30px standard height)
   <span class="text-teal-400">Terminal Font:</span> JetBrains Mono 11.0pt
-  <span class="text-teal-400">Packages:</span> .deb, .rpm, .AppImage (make build)
+  <span class="text-teal-400">Packages:</span> .deb, .rpm, .AppImage (make pack)
   <span class="text-teal-400">Memory Footprint:</span> ~14 MB RSS (Ultra-Lightweight)
         </pre>
       `;
@@ -568,8 +568,8 @@ window.handleMockSubmit = function (event) {
 
     case "themes":
       response.innerHTML = `
-        <div class="text-teal-400 font-semibold mb-1">Built-in Themes:</div>
-        <p class="text-zinc-300 text-[11px]">kitty-dark, nord, dracula, catppuccin-mocha, gruvbox-dark, solarized-dark, solarized-light, clean-light, tokyo-night, one-dark, rose-pine, monokai-pro, synthwave-84</p>
+        <div class="text-teal-400 font-semibold mb-1">Built-in Themes (13):</div>
+        <p class="text-zinc-300 text-[11px]">kitty-dark, nord, dracula, catppuccin-mocha, gruvbox-dark, solarized-dark, tokyo-night, one-dark, rose-pine, monokai-pro, everforest-dark, kanagawa, synthwave-84</p>
         <p class="text-zinc-500 text-[10px] mt-1">Usage: <code class="text-teal-400">theme synthwave-84</code> or click any card in the themes gallery below.</p>
       `;
       break;
